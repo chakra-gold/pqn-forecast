@@ -1,3 +1,34 @@
+# PorQueNão? forecast (pqn-forecast)
+
+A small React Native weather app built with Create React Native App and Expo SDK 27. It gets the device location, looks up the neighborhood and city name with Google's Geocoding API, and lists the daily forecast from the Dark Sky API, with a header showing the place and today's date. `data/` holds sample API responses.
+
+## Recap (2018)
+
+- **Aug 6, 2018**: first version ("pqn 1"): app scaffold, header, forecast list and item components, sample data.
+- **Aug 8, 2018**: changes to `App.js`, the forecast and header components and dependencies; a partly-cloudy icon was renamed.
+- Inactive: no commits since August 8, 2018. Dark Sky's API was shut down by Apple in March 2023, so the forecast request no longer works as written.
+
+## Stack
+
+React Native 0.55 · React 16.3 · Expo SDK 27 · `react-native-scripts` 1.14 · Jest (`jest-expo`) · Yarn lockfile.
+
+## Running
+
+```bash
+yarn install       # or npm install
+yarn start         # opens the Expo packager; scan the QR code with the Expo app
+yarn ios           # or: yarn android
+yarn test
+```
+
+These need tooling contemporary with Expo SDK 27 (2018); current Expo clients no longer open SDK 27 projects.
+
+History in [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+## Create React Native App guide (original)
+
 This project was bootstrapped with [Create React Native App](https://github.com/react-community/create-react-native-app).
 
 Below you'll find information about performing common tasks. The most recent version of this guide is available [here](https://github.com/react-community/create-react-native-app/blob/master/react-native-scripts/template/README.md).
